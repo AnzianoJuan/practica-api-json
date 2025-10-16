@@ -1,0 +1,10 @@
+C:\Users\juani\Desktop\acces\UTN-PROGRAMACION\1ER-AÑO\2DO-cuatrimestre\programacion 2\2do-parcial-pruebas\practica-json-api\practica-n1-json-api\practica-n1-json-api\obj\Debug\practica-n1-json-api.csproj.AssemblyReference.cache
+C:\Users\juani\Desktop\acces\UTN-PROGRAMACION\1ER-AÑO\2DO-cuatrimestre\programacion 2\2do-parcial-pruebas\practica-json-api\practica-n1-json-api\practica-n1-json-api\obj\Debug\practica-n1-json-api.csproj.CoreCompileInputs.cache
+C:\Users\juani\Desktop\acces\UTN-PROGRAMACION\1ER-AÑO\2DO-cuatrimestre\programacion 2\2do-parcial-pruebas\practica-json-api\practica-n1-json-api\practica-n1-json-api\bin\Debug\practica-n1-json-api.exe.config
+C:\Users\juani\Desktop\acces\UTN-PROGRAMACION\1ER-AÑO\2DO-cuatrimestre\programacion 2\2do-parcial-pruebas\practica-json-api\practica-n1-json-api\practica-n1-json-api\bin\Debug\practica-n1-json-api.exe
+C:\Users\juani\Desktop\acces\UTN-PROGRAMACION\1ER-AÑO\2DO-cuatrimestre\programacion 2\2do-parcial-pruebas\practica-json-api\practica-n1-json-api\practica-n1-json-api\bin\Debug\practica-n1-json-api.pdb
+C:\Users\juani\Desktop\acces\UTN-PROGRAMACION\1ER-AÑO\2DO-cuatrimestre\programacion 2\2do-parcial-pruebas\practica-json-api\practica-n1-json-api\practica-n1-json-api\bin\Debug\Newtonsoft.Json.dll
+C:\Users\juani\Desktop\acces\UTN-PROGRAMACION\1ER-AÑO\2DO-cuatrimestre\programacion 2\2do-parcial-pruebas\practica-json-api\practica-n1-json-api\practica-n1-json-api\bin\Debug\Newtonsoft.Json.xml
+C:\Users\juani\Desktop\acces\UTN-PROGRAMACION\1ER-AÑO\2DO-cuatrimestre\programacion 2\2do-parcial-pruebas\practica-json-api\practica-n1-json-api\practica-n1-json-api\obj\Debug\practica.BE021571.Up2Date
+C:\Users\juani\Desktop\acces\UTN-PROGRAMACION\1ER-AÑO\2DO-cuatrimestre\programacion 2\2do-parcial-pruebas\practica-json-api\practica-n1-json-api\practica-n1-json-api\obj\Debug\practica-n1-json-api.exe
+C:\Users\juani\Desktop\acces\UTN-PROGRAMACION\1ER-AÑO\2DO-cuatrimestre\programacion 2\2do-parcial-pruebas\practica-json-api\practica-n1-json-api\practica-n1-json-api\obj\Debug\practica-n1-json-api.pdb
